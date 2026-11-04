@@ -17,6 +17,9 @@ permalink: /archive/
 
 ## Gigs Archive
 
+### Fri 31 Oct 2026 — The Jama, Toronto
+Jamaween, Opening 3h set · EBM, Electro, Techno
+
 ### Fri 2 Oct 2026 — Nonverbal Communication, Toronto
 Peak time hypnotic techno set
 
