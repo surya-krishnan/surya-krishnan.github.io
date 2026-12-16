@@ -17,6 +17,9 @@ permalink: /archive/
 
 ## Gigs Archive
 
+### Fri 4 Dec 2026 — Innershock, Toronto
+Closing set after Zvrra (US)
+
 ### Fri 31 Oct 2026 — The Jama, Toronto
 Jamaween, Opening 3h set · EBM, Electro, Techno
 

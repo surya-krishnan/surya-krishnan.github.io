@@ -4,5 +4,5 @@ title: Upcoming
 permalink: /upcoming/
 ---
 
-### Fri 4 Dec 2026 — Innershock, Toronto
-Closing set after Zvrra (US)
+### Thu 28 Jan 2027 — TBA, Toronto
+Hypnotic techno
