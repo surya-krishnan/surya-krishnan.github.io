@@ -24,7 +24,7 @@ Closing set after Zvrra (US)
 Jamaween, Opening 3h set · EBM, Electro, Techno
 
 ### Fri 2 Oct 2026 — Nonverbal Communication, Toronto
-Peak time hypnotic techno set
+Peak time hypnotic techno set before Lonefront (US)
 
 ### Fri 18 Sept 2026 — FFF Rave, Toronto
 Opening hypnotic techno set
